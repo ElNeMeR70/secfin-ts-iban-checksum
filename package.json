@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/secfin-ts-iban-checksum",
+  "version": "1.0.0",
+  "description": "Zero-dependency ISO 13616 IBAN Modulo-97 BigInt validator for fintech forms.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
